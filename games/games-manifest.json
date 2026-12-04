@@ -159,5 +159,25 @@
       "Font bitmap gốc (`fnt.png`+`cf.png`) hỗ trợ đầy đủ Tiếng Việt có dấu / Anh / Nga + nhạc MIDI `mm*.mid` & WAV SFX gốc",
       "Chơi nhiều người 2–4 người Co-op Chiến dịch & PvP Tử chiến (?mp=C3xxxx, BroadcastChannel / API / HTTPS / WSS)"
     ]
+  },
+  {
+    "slug": "highschool",
+    "title": "High School Hook Ups",
+    "originalTitle": "High School Hook Ups",
+    "vendor": "Gameloft",
+    "resolution": "176×208",
+    "genre": "Mô phỏng Học đường / Phiêu lưu · J2ME Port",
+    "repo": "https://github.com/EpicTalesCoder/highschool-clone.git",
+    "jarFile": "games/highschool/original/highschool_nzdc929x.jar",
+    "playUrl": "./games/highschool/web-port/index.html",
+    "directGameUrl": "./games/highschool/web-port/index.html",
+    "coverImage": "./games/highschool/web-port/assets/title-cover.png",
+    "status": "playable",
+    "features": [
+      "1:1 J2ME 176×208 Gameloft BSprite v2 (`0x05df`) & bitmap font gốc hỗ trợ đầy đủ Tiếng Việt / Anh từ `GloftHUHS`",
+      "Chọn nhân vật Lena Maddox / Ben Wright, 11 Chương cốt truyện (`First Day` → `Starry Night`), Bản đồ trường & 8 địa điểm",
+      "Máy ảo hội thoại/tán tỉnh `/DIA`, Sổ kỷ yếu 12 nhân vật, Nhiệm vụ, Túi đồ, Thành tựu & Mini-game Kiểm tra Toán / Bắn tàu",
+      "Âm thanh `/4` WAV SFX & MIDI BGM gốc + Chơi nhiều người 2–4P Campus Online (?mp=HSxxxx, /api/mp, MQTT-WSS, ntfy, BroadcastChannel)"
+    ]
   }
 ]
