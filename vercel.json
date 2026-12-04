@@ -19,7 +19,8 @@
     { "source": "/games/ancient-empires-2", "destination": "/games/ancient-empires-2/web-port/index.html", "permanent": false },
     { "source": "/games/uno-friends", "destination": "/games/uno-friends/web-port/index.html", "permanent": false },
     { "source": "/games/worms-reloaded", "destination": "/games/worms-reloaded/web-port/index.html", "permanent": false },
-    { "source": "/games/pipyaki-pro", "destination": "/games/pipyaki-pro/web-port/index.html", "permanent": false }
+    { "source": "/games/pipyaki-pro", "destination": "/games/pipyaki-pro/web-port/index.html", "permanent": false },
+    { "source": "/games/clone3d", "destination": "/games/clone3d/web-port/index.html", "permanent": false }
   ],
   "headers": [
     {

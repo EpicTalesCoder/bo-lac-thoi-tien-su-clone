@@ -139,5 +139,25 @@
       "Chế độ Đấu trường (Deathmatch, Team Match, Capture the Flag) trên 9 bản đồ gốc cùng AI Bots",
       "Chơi nhiều người 2–4 người Online / LAN / Đa Tab (?mp=PKxxxx, Host-authoritative 25Hz + BroadcastChannel / API / WSS)"
     ]
+  },
+  {
+    "slug": "clone3d",
+    "title": "Clone 3D",
+    "originalTitle": "Clone 3D",
+    "vendor": "NET Lizard",
+    "resolution": "240×320",
+    "genre": "Bắn súng 3D Góc nhìn thứ nhất (FPS) · J2ME Port",
+    "repo": "https://github.com/EpicTalesCoder/clone3d-clone.git",
+    "jarFile": "games/clone3d/original/clone3d_mrfjcnzy.jar",
+    "playUrl": "./games/clone3d/web-port/index.html",
+    "directGameUrl": "./games/clone3d/web-port/index.html",
+    "coverImage": "./games/clone3d/web-port/assets/cover.png",
+    "status": "playable",
+    "features": [
+      "1:1 Software 3D Portal-Sector Rasterizer: giải mã 100% map `lvl1..12`, BIP RLE vũ khí `fp1..11`, texture `w1..56` & mô hình 3D `o*`/`un1..4`",
+      "Trọn vẹn 11 màn Chiến dịch + Epilogue (đã mở khóa toàn bộ, không SMS) + Terminal, Mech, Tháp pháo & Mini game Bắn Tàu Vũ Trụ",
+      "Font bitmap gốc (`fnt.png`+`cf.png`) hỗ trợ đầy đủ Tiếng Việt có dấu / Anh / Nga + nhạc MIDI `mm*.mid` & WAV SFX gốc",
+      "Chơi nhiều người 2–4 người Co-op Chiến dịch & PvP Tử chiến (?mp=C3xxxx, BroadcastChannel / API / HTTPS / WSS)"
+    ]
   }
 ]
